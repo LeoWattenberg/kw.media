@@ -47,13 +47,15 @@ de:{
   tooFew:'Zu wenige Ereignisse: Für {s}×{s} brauchst du mindestens {m}.', tRoundStarted:'Runde {r} gestartet – jetzt den neuen Link teilen!', freeText:'FREI',
   cardLink:'Zuschauer-Link', linkCopy:'Kopieren', linkOpen:'Testen ↗', linkLen:'{n} Zeichen', tCopied:'Link kopiert',
   linkLong:'Zu lang für eine Twitch-Nachricht (max. 500 Zeichen) – poste ihn in Discord, ins Panel oder als Bot-Befehl, oder kürze die Ereignisse.',
-  linkOk:'Passt in eine Chat-Nachricht. Jeder öffnet den Link, gibt seinen Twitch-Namen ein und bekommt seine eigene Karte.',
+  linkOk:'Passt in eine Chat-Nachricht. Jeder öffnet den Link, gibt seinen Chat-Namen ein und bekommt seine eigene Karte.',
   linkLocal:'Achtung: Die Datei liegt nur auf deinem PC – Zuschauer können diesen Link nicht öffnen. Für echte Runden muss das Bingo online liegen (z. B. auf kw.media). Zum Testen klappt „Testen ↗“.',
   fJoin:'Hinweis für Zuschauer (im Bild)', joinPh:'z. B. Karte: !karte im Chat', joinDefault:'Karte: Link im Chat · Volle Reihe? Schreib {cmd}',
-  cardChat:'Chat · Twitch', twitchChannel:'Twitch-Kanal', twitchPh:'deinkanal', connect:'Verbinden', disconnect:'Trennen', fCmd:'Chat-Befehl',
+  cardChat:'Chat', chatSource:'Quelle', srcSyth:'YouTube · SimpleYTH', twitchChannel:'Twitch-Kanal', twitchPh:'deinkanal',
+  sythChannel:'Kanal in SimpleYTH', sythPh:'Kanalname oder UC…', sythKey:'SimpleYTH-API-Key', sythKeyPh:'syth_…',
+  sythHint:'Liest den YouTube-Chat (und, wenn verknüpft, Twitch) über SimpleYTH. Den Key findest du im SimpleYTH-Dashboard unter /Api. Er bleibt nur in diesem Browser gespeichert und geht nur an SimpleYTH. In einer OBS-Browserquelle trägst du ihn einmal über „Interagieren“ ein.', connect:'Verbinden', disconnect:'Trennen', fCmd:'Chat-Befehl',
   chatHint:'Schreibt jemand {cmd} (oder nur „bingo“), prüft das Tool seine Karte automatisch. Kein Login nötig.',
-  stOff:'Nicht verbunden', stConnecting:'Verbinde …', stReconnecting:'Verbindung weg – versuche es erneut …', stOn:'Verbunden mit #{ch}', stError:'Fehler', stNoAnswer:'#{ch} antwortet nicht – Kanalname richtig?', stImpossible:'Verbindung nicht möglich', raw:'{s}', tEnterChannel:'Bitte erst den Twitch-Kanal eintragen',
-  cardWinners:'Gewinner', noWinners:'Noch kein Bingo.', removeWinner:'Entfernen', cardCheck:'Karte von Hand prüfen', checkPh:'Twitch-Name', checkBtn:'Prüfen',
+  stOff:'Nicht verbunden', stConnecting:'Verbinde …', stReconnecting:'Verbindung weg – versuche es erneut …', stOn:'Verbunden mit #{ch}', stOnSyth:'Verbunden mit #{ch} über SimpleYTH', stRetryWhy:'{s} – versuche es erneut …', stBadKey:'SimpleYTH lehnt den Key ab – im Dashboard unter /Api prüfen', stBadChannel:'#{ch} gehört nicht zu diesem SimpleYTH-Key', stError:'Fehler', stNoAnswer:'#{ch} antwortet nicht – Kanalname richtig?', stImpossible:'Verbindung nicht möglich', raw:'{s}', tEnterChannel:'Bitte erst den Kanal eintragen', tEnterKey:'Bitte erst den SimpleYTH-Key eintragen',
+  cardWinners:'Gewinner', noWinners:'Noch kein Bingo.', removeWinner:'Entfernen', cardCheck:'Karte von Hand prüfen', checkPh:'Chat-Name', checkBtn:'Prüfen',
   checkWin:'BINGO – gültige Reihe!', checkNo:'Noch kein Bingo – beste Reihe {b}/{s}.', addWinner:'Als Gewinner eintragen', alreadyWon:'Ist schon eingetragen.',
   cardLayout:'Layout', fFormat:'Format', camSlots:'Cam-Slots', none:'Keine', camFill:'Cam-Fläche',
   fillPlaceholder:'Platzhalter – Cam in OBS drüberlegen', fillTransparent:'Transparent – für OBS-Browserquelle', fillMagenta:'Magenta – Chroma Key (empfohlen)', fillBlue:'Blau – Chroma Key', fillGreen:'Grün – Chroma Key',
@@ -66,17 +68,17 @@ de:{
   tExported:'Bild {f} exportiert', tExportFail:'Export fehlgeschlagen', tPopupBlocked:'Popup blockiert – bitte Popups für diese Datei erlauben.', tPopupOpen:'Stream-Fenster offen – in OBS als Fensteraufnahme hinzufügen.', tStorageFull:'Browser-Speicher ist voll.',
   helpTitle:'So läuft Stream-Bingo',
   help1:'<b>Ereignisse festlegen:</b> Trag typische Stream-Momente ein (eins pro Zeile) und klick auf „Neue Runde starten“.',
-  help2:'<b>Link teilen:</b> Kopier den Zuschauer-Link in den Chat, ins Panel oder in einen Bot-Befehl. Jeder öffnet ihn, gibt seinen Twitch-Namen ein und bekommt seine <i>eigene</i> Karte – berechnet aus Name und Runde, ganz ohne Server.',
+  help2:'<b>Link teilen:</b> Kopier den Zuschauer-Link in den Chat, ins Panel oder in einen Bot-Befehl. Jeder öffnet ihn, gibt seinen Chat-Namen ein und bekommt seine <i>eigene</i> Karte – berechnet aus Name und Runde, ganz ohne Server.',
   help3:'<b>Markieren:</b> Passiert etwas im Stream, klick es unter „Ereignisse“ an. Die Zuschauer markieren auf ihrer Karte selbst mit.',
   help4:'<b>Bingo rufen:</b> Wer eine volle Reihe hat (waagerecht, senkrecht oder diagonal), schreibt {cmd} in den Chat. Das Tool rechnet seine Karte nach und prüft sie gegen deine Markierungen – nur echte Bingos werden eingeblendet.',
   helpObsH:'OBS einrichten',
   helpObs:'Wie bei der Tierliste: „Stream-Fenster ↗“ öffnen und in OBS als Fensteraufnahme hinzufügen, die Kamera als eigene Quelle über den Cam-Slot legen – oder Cam-Fläche „Magenta“ und Chroma Key, wenn die Kamera hinter der Liste liegen soll.',
   helpFairH:'Warum man nicht schummeln kann',
-  helpFair:'Die Karte hängt am Twitch-Namen und an der Runde. Wer einen anderen Namen eintippt, bekommt eine andere Karte – und die passt nicht zu seinem Chat-Namen. Zählen tun nur Ereignisse, die <i>du</i> markiert hast.',
+  helpFair:'Die Karte hängt am Chat-Namen und an der Runde. Wer einen anderen Namen eintippt, bekommt eine andere Karte – und die passt nicht zu seinem Chat-Namen. Zählen tun nur Ereignisse, die <i>du</i> markiert hast.',
   gotIt:'Alles klar',
-  vNameLabel:'Dein Twitch-Name', vNamePh:'z. B. defender833', vShow:'Meine Karte zeigen', vChange:'Name ändern', vRound:'Runde {r}', vFor:'Karte von',
-  vHint:'Tippe ein Feld an, wenn es im Stream passiert. Deine Karte hängt an deinem Namen – nur mit deinem echten Twitch-Namen zählt dein Bingo.',
-  vBingo:'BINGO! Schreib jetzt {cmd} in den Twitch-Chat.', vReset:'Markierungen löschen', vErr:'Dieser Bingo-Link ist ungültig oder unvollständig. Frag im Chat nach dem aktuellen Link.', vOld:'Dein Browser ist zu alt für diesen Link – bitte aktualisieren.'
+  vNameLabel:'Dein Chat-Name', vNamePh:'z. B. defender833', vShow:'Meine Karte zeigen', vChange:'Name ändern', vRound:'Runde {r}', vFor:'Karte von',
+  vHint:'Tippe ein Feld an, wenn es im Stream passiert. Deine Karte hängt an deinem Namen – nur mit deinem echten Chat-Namen zählt dein Bingo.',
+  vBingo:'BINGO! Schreib jetzt {cmd} in den Chat.', vReset:'Markierungen löschen', vErr:'Dieser Bingo-Link ist ungültig oder unvollständig. Frag im Chat nach dem aktuellen Link.', vOld:'Dein Browser ist zu alt für diesen Link – bitte aktualisieren.'
 },
 en:{
   pageTitle:'Bingo · kw.media', appName:'Stream Bingo', tagline:'runs locally, no ads', langLabel:'Deutsch', langCode:'DEU', help:'Help',
@@ -92,13 +94,15 @@ en:{
   tooFew:'Not enough events: {s}×{s} needs at least {m}.', tRoundStarted:'Round {r} started – share the new link now!', freeText:'FREE',
   cardLink:'Viewer link', linkCopy:'Copy', linkOpen:'Test ↗', linkLen:'{n} characters', tCopied:'Link copied',
   linkLong:'Too long for a Twitch message (max 500 characters) – post it in Discord, a panel or a bot command, or shorten the events.',
-  linkOk:'Fits into a chat message. Everyone opens the link, enters their Twitch name and gets their own card.',
+  linkOk:'Fits into a chat message. Everyone opens the link, enters their chat name and gets their own card.',
   linkLocal:'Note: this file is only on your PC – viewers can’t open this link. For real rounds the bingo has to be online (e.g. on kw.media). “Test ↗” works for trying it out.',
   fJoin:'Note for viewers (on screen)', joinPh:'e.g. Card: !card in chat', joinDefault:'Card: link in chat · Full line? Type {cmd}',
-  cardChat:'Chat · Twitch', twitchChannel:'Twitch channel', twitchPh:'yourchannel', connect:'Connect', disconnect:'Disconnect', fCmd:'Chat command',
+  cardChat:'Chat', chatSource:'Source', srcSyth:'YouTube · SimpleYTH', twitchChannel:'Twitch channel', twitchPh:'yourchannel',
+  sythChannel:'Channel in SimpleYTH', sythPh:'channel name or UC…', sythKey:'SimpleYTH API key', sythKeyPh:'syth_…',
+  sythHint:'Reads your YouTube chat (and Twitch, if linked) through SimpleYTH. You’ll find the key in the SimpleYTH dashboard under /Api. It’s only stored in this browser and only sent to SimpleYTH. In an OBS browser source, enter it once via “Interact”.', connect:'Connect', disconnect:'Disconnect', fCmd:'Chat command',
   chatHint:'When someone types {cmd} (or just “bingo”), the tool checks their card automatically. No login needed.',
-  stOff:'Not connected', stConnecting:'Connecting …', stReconnecting:'Connection lost – retrying …', stOn:'Connected to #{ch}', stError:'Error', stNoAnswer:'#{ch} isn’t responding – is the channel name right?', stImpossible:'Can’t connect', raw:'{s}', tEnterChannel:'Please enter your Twitch channel first',
-  cardWinners:'Winners', noWinners:'No bingo yet.', removeWinner:'Remove', cardCheck:'Check a card manually', checkPh:'Twitch name', checkBtn:'Check',
+  stOff:'Not connected', stConnecting:'Connecting …', stReconnecting:'Connection lost – retrying …', stOn:'Connected to #{ch}', stOnSyth:'Connected to #{ch} via SimpleYTH', stRetryWhy:'{s} – retrying …', stBadKey:'SimpleYTH rejected the key – check it in the dashboard under /Api', stBadChannel:'#{ch} doesn’t belong to this SimpleYTH key', stError:'Error', stNoAnswer:'#{ch} isn’t responding – is the channel name right?', stImpossible:'Can’t connect', raw:'{s}', tEnterChannel:'Please enter your channel first', tEnterKey:'Please enter your SimpleYTH key first',
+  cardWinners:'Winners', noWinners:'No bingo yet.', removeWinner:'Remove', cardCheck:'Check a card manually', checkPh:'Chat name', checkBtn:'Check',
   checkWin:'BINGO – valid line!', checkNo:'No bingo yet – best line {b}/{s}.', addWinner:'Add as winner', alreadyWon:'Already listed.',
   cardLayout:'Layout', fFormat:'Format', camSlots:'Cam slots', none:'None', camFill:'Cam area',
   fillPlaceholder:'Placeholder – put your cam on top in OBS', fillTransparent:'Transparent – for an OBS browser source', fillMagenta:'Magenta – chroma key (recommended)', fillBlue:'Blue – chroma key', fillGreen:'Green – chroma key',
@@ -111,17 +115,17 @@ en:{
   tExported:'Image {f} exported', tExportFail:'Export failed', tPopupBlocked:'Pop-up blocked – please allow pop-ups for this file.', tPopupOpen:'Stream window is open – add it in OBS as a window capture.', tStorageFull:'Browser storage is full.',
   helpTitle:'How stream bingo works',
   help1:'<b>Set the events:</b> enter typical stream moments (one per line) and click “Start new round”.',
-  help2:'<b>Share the link:</b> post the viewer link in chat, a panel or a bot command. Everyone opens it, enters their Twitch name and gets their <i>own</i> card – calculated from name and round, no server needed.',
+  help2:'<b>Share the link:</b> post the viewer link in chat, a panel or a bot command. Everyone opens it, enters their chat name and gets their <i>own</i> card – calculated from name and round, no server needed.',
   help3:'<b>Mark events:</b> when something happens on stream, click it under “Events”. Viewers mark their own cards.',
   help4:'<b>Call bingo:</b> anyone with a full line (horizontal, vertical or diagonal) types {cmd} in chat. The tool recalculates their card and checks it against your marks – only real bingos are shown.',
   helpObsH:'Setting up OBS',
   helpObs:'Same as the tier list: open “Stream window ↗” and add it in OBS as a window capture, then put your camera on top of the cam slot as its own source – or use the “Magenta” cam area with a chroma key if the camera should sit behind it.',
   helpFairH:'Why nobody can cheat',
-  helpFair:'The card is tied to the Twitch name and the round. Entering a different name gives a different card – which won’t match the chat name. Only events <i>you</i> marked count.',
+  helpFair:'The card is tied to the chat name and the round. Entering a different name gives a different card – which won’t match the chat name. Only events <i>you</i> marked count.',
   gotIt:'Got it',
-  vNameLabel:'Your Twitch name', vNamePh:'e.g. defender833', vShow:'Show my card', vChange:'Change name', vRound:'Round {r}', vFor:'Card of',
-  vHint:'Tap a square when it happens on stream. Your card is tied to your name – your bingo only counts with your real Twitch name.',
-  vBingo:'BINGO! Now type {cmd} in the Twitch chat.', vReset:'Clear marks', vErr:'This bingo link is invalid or incomplete. Ask in chat for the current link.', vOld:'Your browser is too old for this link – please update it.'
+  vNameLabel:'Your chat name', vNamePh:'e.g. defender833', vShow:'Show my card', vChange:'Change name', vRound:'Round {r}', vFor:'Card of',
+  vHint:'Tap a square when it happens on stream. Your card is tied to your name – your bingo only counts with your real chat name.',
+  vBingo:'BINGO! Now type {cmd} in chat.', vReset:'Clear marks', vErr:'This bingo link is invalid or incomplete. Ask in chat for the current link.', vOld:'Your browser is too old for this link – please update it.'
 }};
 const DEFAULT_ITEMS={
   de:['Hund bellt','Streamer stirbt','„Nur noch eine Runde“','Rage-Moment','Chat schreibt „F“','Technik-Problem','Mikro stummgeschaltet','Raid kommt rein','Neuer Follower','Sub-Alert','Snack-Pause','Lacht über eigenen Witz','Lag','Falsche Szene','„Das war Absicht“','Boss im ersten Versuch','Musik zu laut','Es klingelt','Vergisst etwas','„Wo war ich?“','Getränk umgekippt','Spoiler im Chat','Backseat-Gaming','Kamera verrutscht','Clip-Moment'],
@@ -310,7 +314,7 @@ const parseItems=t=>{const seen=new Set(),out=[];for(let l of String(t||'').spli
 const roundId=()=>{const A='ABCDEFGHJKMNPQRSTUVWXYZ23456789';let s='';for(let i=0;i<4;i++) s+=A[Math.floor(Math.random()*A.length)];return s;};
 function defaultState(){
   return {lang:LANG,title:inLang(LANG,'defaultTitle'),size:5,free:true,itemsText:DEFAULT_ITEMS[LANG].join('\n'),cmd:'!bingo',join:'',round:null,hits:[],winners:[],
-    format:'16:9',cams:1,camFill:'placeholder',camRing:true,brand:true,bg:KWM_BG,accent:KWM_COLOR,chatChannel:'',chatAuto:false};
+    format:'16:9',cams:1,camFill:'placeholder',camRing:true,brand:true,bg:KWM_BG,accent:KWM_COLOR,chatSrc:'twitch',chatChannel:'',chatAuto:false};
 }
 function normalize(s){
   const o=defaultState(); if(!s||typeof s!=='object') return o;
@@ -318,6 +322,7 @@ function normalize(s){
   for(const k of ['title','itemsText','cmd','join','chatChannel']) if(typeof s[k]==='string') o[k]=s[k].slice(0,k==='itemsText'?6000:90);
   if([3,4,5].includes(s.size)) o.size=s.size;
   for(const k of ['free','camRing','brand','chatAuto']) if(typeof s[k]==='boolean') o[k]=s[k];
+  if(s.chatSrc==='twitch'||s.chatSrc==='syth') o.chatSrc=s.chatSrc;
   if(FORMATS.includes(s.format)) o.format=s.format;
   if([0,1,2].includes(s.cams)) o.cams=s.cams;
   if(FILLS.includes(s.camFill)) o.camFill=s.camFill;
@@ -355,6 +360,8 @@ function check(names){
 
 /* ---------- Commit / Speichern / Sync ---------- */
 function commit(o={}){
+  /* Quelle umgestellt: die alte Verbindung beenden, neu verbinden nur per Klick */
+  if(chat.want&&chat.src!==chatSrc()){state.chatAuto=false;chatDisconnect(true);}
   if(state.lang!==LANG){LANG=state.lang;applyLang();}
   applyTheme();
   if(!o.skipSidebar) renderSidebar();
@@ -562,6 +569,7 @@ function playCele(){
 function renderSidebar(){
   for(const el of $$('[data-key]')){if(el===document.activeElement) continue;const k=el.dataset.key;if(el.type==='checkbox') el.checked=!!state[k];else el.value=state[k];}
   for(const seg of $$('[data-seg]')){const k=seg.dataset.seg;for(const b of seg.children) b.classList.toggle('on',String(state[k])===b.dataset.val);}
+  paintChatCard();
   renderRoundInfo();
 }
 function renderRoundInfo(){
@@ -620,23 +628,41 @@ function applyLang(){
   for(const el of $$('[data-i18n-title]')) el.title=i18n(el.dataset.i18nTitle);
   for(const el of $$('[data-i18n-aria]')) el.setAttribute('aria-label',i18n(el.dataset.i18nAria));
   const lb=$('#btnLang'); lb.innerHTML=''; const a=document.createElement('span'); a.textContent=i18n('langLabel'); const c=document.createElement('small'); c.textContent=i18n('langCode'); lb.append(a,c);
-  paintChatStatus();
+  paintChatCard(); paintChatStatus();
 }
 
-/* ---------- Twitch-Chat (anonym, nur lesen) ---------- */
+/* ---------- Chat (nur lesen): Twitch anonym oder SimpleYTH (YouTube, auch Twitch) ---------- */
 const IRC_URL=(()=>{const u=new URLSearchParams(location.search).get('irc');return u&&/^wss?:\/\/(127\.0\.0\.1|localhost)(:\d+)?\/?$/.test(u)?u:'wss://irc-ws.chat.twitch.tv:443';})();
-const chat={ws:null,want:false,status:'off',retry:0,timer:0,joinT:0,channel:'',msg:null};
-const cleanChannel=c=>String(c||'').trim().toLowerCase().replace(/^https?:\/\/(www\.|m\.)?twitch\.tv\//,'').replace(/^[#@]/,'').replace(/[^a-z0-9_]/g,'').slice(0,25);
+/* SimpleYTH: feste Adresse. Der Key liegt getrennt vom Tool-Zustand im Browser-Speicher und geht nur als PASS-Zeile an SimpleYTH –
+   nie in Adresse, Zustand, Stream-Fenster-Sync oder Export. */
+const SYTH_URL='wss://syth.games-on-sale.de/kwmedia', SYTH_KEY='kwm-syth-key';
+const chat={ws:null,want:false,status:'off',retry:0,timer:0,joinT:0,channel:'',src:'twitch',msg:null,seen:new Set()};
+const chatSrc=()=>state.chatSrc==='syth'?'syth':'twitch';
+function sythKey(){try{return localStorage.getItem(SYTH_KEY)||'';}catch(e){return '';}}
+function setSythKey(v){try{if(v) localStorage.setItem(SYTH_KEY,v);else localStorage.removeItem(SYTH_KEY);}catch(e){}}
+const cleanChannel=(c,src)=>{const s=String(c||'').trim();return src==='syth'
+  ?s.replace(/^https?:\/\/(www\.|m\.)?youtube\.com\/(channel\/)?/i,'').replace(/^[#@]/,'').replace(/[^\w.-]/g,'').slice(0,40)
+  :s.toLowerCase().replace(/^https?:\/\/(www\.|m\.)?twitch\.tv\//,'').replace(/^[#@]/,'').replace(/[^a-z0-9_]/g,'').slice(0,25);};
+const chatReady=()=>!!cleanChannel(state.chatChannel,chatSrc())&&(chatSrc()!=='syth'||!!sythKey());
+/* Jede Zeile endet mit \r\n: SimpleYTH wertet Zeilen ohne nicht aus, Twitch nimmt beides. */
+function ircSend(ws,line){try{ws.send(line+'\r\n');}catch(e){}}
 function setChatStatus(st,key,params){chat.status=st;chat.msg=key?[key,params]:null;paintChatStatus();}
 function paintChatStatus(){
   const el=$('#chatStatus'), st=chat.status;
   el.className='chat-status '+({on:'on',connecting:'wait',reconnecting:'wait',error:'err'}[st]||'');
-  el.querySelector('span').textContent=chat.msg?i18n(chat.msg[0],chat.msg[1]):i18n({off:'stOff',connecting:'stConnecting',reconnecting:'stReconnecting',on:'stOn',error:'stError'}[st],{ch:chat.channel});
+  el.querySelector('span').textContent=chat.msg?i18n(chat.msg[0],chat.msg[1]):i18n({off:'stOff',connecting:'stConnecting',reconnecting:'stReconnecting',on:chat.src==='syth'?'stOnSyth':'stOn',error:'stError'}[st],{ch:chat.channel});
   const b=$('#btnChat'); b.textContent=i18n(chat.want?'disconnect':'connect'); b.classList.toggle('primary',!chat.want);
 }
+function paintChatCard(){
+  const syth=chatSrc()==='syth';
+  $('#chatChLabel').textContent=i18n(syth?'sythChannel':'twitchChannel');
+  $('[data-key=chatChannel]').placeholder=i18n(syth?'sythPh':'twitchPh');
+  for(const x of $$('.syth-only')) x.hidden=!syth;
+}
 function chatConnect(){
-  const ch=cleanChannel(state.chatChannel); if(!ch){toast(i18n('tEnterChannel'));return;}
-  chatDisconnect(true); chat.channel=ch; chat.want=true; chat.retry=0;
+  const src=chatSrc(), ch=cleanChannel(state.chatChannel,src); if(!ch){toast(i18n('tEnterChannel'));return;}
+  if(src==='syth'&&!sythKey()){toast(i18n('tEnterKey'));$('#chatKey').focus();return;}
+  chatDisconnect(true); chat.src=src; chat.channel=ch; chat.want=true; chat.retry=0;
   if(!state.chatAuto){state.chatAuto=true;commit({skipSidebar:true});}
   openSocket();
 }
@@ -646,28 +672,50 @@ function chatDisconnect(silent){
   if(!silent&&state.chatAuto){state.chatAuto=false;commit({skipSidebar:true});}
   setChatStatus('off');
 }
+/* Key oder Kanal abgelehnt: nicht weiter probieren, sondern die Ursache stehen lassen */
+function chatFail(key,params){
+  chat.want=false; clearTimeout(chat.timer); clearTimeout(chat.joinT);
+  const ws=chat.ws; chat.ws=null; if(ws){try{ws.close();}catch(e){}}
+  setChatStatus('error',key,params);
+}
 function openSocket(){
   setChatStatus(chat.retry?'reconnecting':'connecting');
-  let ws; try{ws=new WebSocket(IRC_URL);}catch(e){setChatStatus('error','stImpossible');return;}
+  const syth=chat.src==='syth';
+  let ws; try{ws=new WebSocket(syth?SYTH_URL:IRC_URL);}catch(e){setChatStatus('error','stImpossible');return;}
   chat.ws=ws;
-  ws.onopen=()=>{ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands');ws.send('PASS SCHMOOPIIE');ws.send('NICK justinfan'+(10000+Math.floor(Math.random()*80000)));ws.send('JOIN #'+chat.channel);
+  ws.onopen=()=>{for(const l of ['CAP REQ :twitch.tv/tags twitch.tv/commands','PASS '+(syth?sythKey():'SCHMOOPIIE'),'NICK justinfan'+(10000+Math.floor(Math.random()*80000)),'JOIN #'+chat.channel]) ircSend(ws,l);
     clearTimeout(chat.joinT);chat.joinT=setTimeout(()=>{if(chat.ws===ws&&chat.status!=='on') setChatStatus('error','stNoAnswer',{ch:chat.channel});},8000);};
   ws.onmessage=e=>{if(chat.ws!==ws) return;for(const line of String(e.data).split('\r\n')) if(line) onIrc(line,ws);};
   ws.onclose=()=>{if(chat.ws!==ws) return;chat.ws=null;clearTimeout(chat.joinT);
-    if(chat.want){const d=Math.min(30000,1000*2**Math.min(chat.retry++,5));setChatStatus('reconnecting');chat.timer=setTimeout(()=>{if(chat.want) openSocket();},d);}else setChatStatus('off');};
+    if(chat.want){const why=chat.status==='error'&&chat.msg&&chat.msg[0]==='raw'?chat.msg[1].s:'', d=Math.min(30000,1000*2**Math.min(chat.retry++,5));
+      setChatStatus('reconnecting',why?'stRetryWhy':null,why?{s:why}:null);chat.timer=setTimeout(()=>{if(chat.want) openSocket();},d);}
+    else setChatStatus('off');};
 }
 function onIrc(line,ws){
-  if(line.startsWith('PING')){try{ws.send('PONG'+line.slice(4));}catch(e){}return;}
+  if(line.startsWith('PING')){ircSend(ws,'PONG'+line.slice(4));return;}
   let rest=line; const tags={};
   if(rest[0]==='@'){const i=rest.indexOf(' ');for(const kv of rest.slice(1,i).split(';')){const j=kv.indexOf('=');tags[kv.slice(0,j)]=kv.slice(j+1);}rest=rest.slice(i+1);}
   const m=/^(?::(\S+) )?(\S+)(?: (.*?))?(?: :(.*))?$/.exec(rest); if(!m) return;
   const prefix=m[1]||'',cmd=m[2],trail=m[4]||'';
   if(cmd==='ROOMSTATE'||cmd==='366'||(cmd==='JOIN'&&/^justinfan/.test(prefix))){if(chat.status!=='on'){clearTimeout(chat.joinT);chat.retry=0;setChatStatus('on');}return;}
   if(cmd==='RECONNECT'){try{ws.close();}catch(e){}return;}
-  if(cmd==='NOTICE'&&/fail|invalid|banned|suspend|unavailable/i.test(trail)){setChatStatus('error','raw',{s:trail.slice(0,90)});return;}
-  if(cmd==='PRIVMSG') onChatMessage({user:prefix.split('!')[0],name:(tags['display-name']||'').replace(/\\s/g,' '),text:trail});
+  if(cmd==='NOTICE'){
+    if(chat.src==='syth'&&/authentication failed/i.test(trail)){chatFail('stBadKey');return;}
+    if(chat.src==='syth'&&/invalid channel/i.test(trail)){chatFail('stBadChannel',{ch:chat.channel});return;}
+    if(/fail|invalid|banned|suspend|unavailable/i.test(trail)){
+      clearTimeout(chat.joinT); setChatStatus('error','raw',{s:trail.slice(0,90)});
+      /* SimpleYTH lässt den Socket offen; ein neuer Anlauf mit Backoff ist laut Doku robuster */
+      if(chat.src==='syth'){try{ws.close();}catch(e){}}
+    }
+    return;
+  }
+  if(cmd==='PRIVMSG'){
+    const id=tags.id||'';
+    if(id){if(chat.seen.has(id)) return;chat.seen.add(id);if(chat.seen.size>500) chat.seen.delete(chat.seen.values().next().value);}
+    onChatMessage({user:prefix.split('!')[0],name:(tags['display-name']||'').replace(/\\s/g,' '),text:trail});
+  }
 }
-/* Eingang für jede Chat-Quelle (Twitch jetzt, später z. B. YouTube über SYTH): {user, name, text} */
+/* Eingang für jede Chat-Quelle (Twitch direkt, YouTube und Twitch über SimpleYTH): {user, name, text} */
 const lastTry=new Map();
 function onChatMessage(msg){
   const t=String(msg.text||'').trim().toLowerCase(), cmd=cmdText().toLowerCase(), first=t.split(/\s+/)[0];
@@ -791,6 +839,9 @@ $('#btnCheck').onclick=()=>{
 $('#checkName').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('#btnCheck').click();}});
 $('#btnChat').onclick=()=>{chat.want?chatDisconnect(false):chatConnect();};
 $('[data-key=chatChannel]').addEventListener('keydown',e=>{if(e.key==='Enter'&&!chat.want){e.preventDefault();e.target.blur();chatConnect();}});
+/* Key-Feld ohne data-key: es gehört nicht zum Tool-Zustand */
+$('#chatKey').value=sythKey(); $('#chatKey').addEventListener('input',e=>setSythKey(e.target.value.trim()));
+$('#chatKey').addEventListener('keydown',e=>{if(e.key==='Enter'&&!chat.want){e.preventDefault();e.target.blur();chatConnect();}});
 $('#btnStream').onclick=()=>toggleStream(true);
 $('#btnPopup').onclick=()=>{
   const [w,h]=state.format==='16:9'?[1280,720]:state.format==='9:16'?[540,960]:[800,800];
@@ -833,6 +884,6 @@ applyLang(); applyTheme();
 if(state.round) commit({fromPeer:true}); else if(!startRound(false)) commit();
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>renderStage());
 if(IS_STREAM_WIN&&window.opener){peers.add(window.opener);try{window.opener.postMessage({kwm:'hello'},'*');}catch(e){}}
-if(state.chatAuto&&state.chatChannel&&!(IS_STREAM_WIN&&window.opener)) chatConnect();
+if(state.chatAuto&&chatReady()&&!(IS_STREAM_WIN&&window.opener)) chatConnect();
 window.__kwm={get state(){return state;},get chat(){return chat.status;},cardFor:(n)=>state.round?cardFor(n,state.round):null,claim,onChatMessage,get log(){return log;}};
 })();

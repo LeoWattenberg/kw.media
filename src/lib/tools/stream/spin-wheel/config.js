@@ -32,7 +32,7 @@ de:{
   ga5:'<b>Datenschutz:</b> Für den Versand brauchst du Daten des Gewinners – nur dafür nutzen und danach löschen. Das Rad selbst speichert nur Chat-Namen, und zwar lokal in deinem Browser.',
   gaTip:'Tipp: Ein kurzer Satz wie „Teilnahme ab 18 · Bedingungen: !tb“ passt ins Feld „Hinweis im Bild“.', gaOk:'Verstanden',
   helpTitle:'So funktioniert das Glücksrad',
-  help1:'<b>Einträge:</b> Eigene Liste (eine Zeile pro Feld) – oder „Chat-Teilnahme“: Zuschauer schreiben z. B. <b>!join</b> in den Twitch-Chat und landen auf dem Rad. „Teilnahme öffnen“ startet, beim Drehen wird automatisch geschlossen.',
+  help1:'<b>Einträge:</b> Eigene Liste (eine Zeile pro Feld) – oder „Chat-Teilnahme“: Zuschauer schreiben z. B. <b>!join</b> in den Chat und landen auf dem Rad. „Teilnahme öffnen“ startet, beim Drehen wird automatisch geschlossen.',
   help2:'<b>Drehen:</b> Button oder <kbd>Leertaste</kbd>. Das Ergebnis wird fair mit dem Zufallsgenerator des Browsers gezogen – jedes Feld hat exakt die gleiche Chance, das Rad zeigt es nur schön an.',
   help3:'<b>Rückmeldung:</b> Nach dem Dreh läuft auf Wunsch ein Countdown. Schreibt der Gewinner in der Zeit in den Chat, siehst du ✓ und seine Nachricht direkt im Bild.',
   help4:'<b>Gewinnspiel?</b> Denk an Teilnahmebedingungen – der Kurz-Check in der Karte „Rad“ hilft.'
@@ -68,7 +68,7 @@ en:{
   ga5:'<b>Privacy:</b> you’ll need the winner’s details to ship the prize – use them only for that and delete them afterwards. The wheel itself only stores chat names, locally in your browser.',
   gaTip:'Tip: a short line like “18+ · Rules: !rules” fits in the “On-screen note” field.', gaOk:'Got it',
   helpTitle:'How the wheel works',
-  help1:'<b>Entries:</b> your own list (one line per slice) – or “Chat entry”: viewers type e.g. <b>!join</b> in Twitch chat and land on the wheel. “Open entries” starts it, spinning closes entries automatically.',
+  help1:'<b>Entries:</b> your own list (one line per slice) – or “Chat entry”: viewers type e.g. <b>!join</b> in chat and land on the wheel. “Open entries” starts it, spinning closes entries automatically.',
   help2:'<b>Spin:</b> button or <kbd>Space</kbd>. The result is drawn fairly with the browser’s random number generator – every slice has exactly the same chance, the wheel just shows it nicely.',
   help3:'<b>Winner response:</b> optionally a countdown runs after the spin. If the winner writes in chat in time, you’ll see ✓ and their message right on screen.',
   help4:'<b>Giveaway?</b> Remember official rules – the quick check in the “Wheel” card helps.'

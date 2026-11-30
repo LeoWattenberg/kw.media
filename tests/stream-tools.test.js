@@ -104,6 +104,32 @@ test('the kit honors the embed parameters the tool pages pass', () => {
 	}
 });
 
+test('every chat runtime ends IRC lines with CRLF and keeps the SimpleYTH key out of the tool state', () => {
+	const runtimes = {
+		'kit/core.js': 'src/components/tools/stream/ChatCard.astro',
+		'tier-list/tier-list.js': 'src/components/tools/stream/TierList.astro',
+		'stream-bingo/stream-bingo.js': 'src/components/tools/stream/StreamBingo.astro',
+	};
+	for (const [runtime, markupPath] of Object.entries(runtimes)) {
+		const js = repoFile(`src/lib/tools/stream/${runtime}`);
+		// SimpleYTH ignores lines without CRLF, so every send goes through ircSend.
+		assert.deepEqual([...js.matchAll(/\bws\.send\(/g)].length, 1, `${runtime} sends outside ircSend`);
+		assert.match(js, /function ircSend\(ws,line\)\{try\{ws\.send\(line\+'\\r\\n'\);\}catch\(e\)\{\}\}/, `${runtime} ircSend`);
+		// Fixed domain (TLS is issued for it), never the IP and never the ?irc= override.
+		assert.match(js, /const SYTH_URL='wss:\/\/syth\.games-on-sale\.de\/kwmedia'/, `${runtime} SimpleYTH URL`);
+		assert.match(js, /new WebSocket\(syth\?SYTH_URL:IRC_URL\)/, `${runtime} picks the socket by source`);
+		assert.match(js, /'PASS '\+\(syth\?sythKey\(\):'SCHMOOPIIE'\)/, `${runtime} sends the key only as PASS to SimpleYTH`);
+		assert.doesNotMatch(js, /2\.59\.133\.105/, `${runtime} uses the IP`);
+
+		const markup = repoFile(markupPath);
+		const keyField = /<input[^>]*id="chatKey"[^>]*>/.exec(markup)?.[0];
+		assert.ok(keyField, `${markupPath} has no key field`);
+		assert.match(keyField, /type="password"/, `${markupPath} key field is not a password field`);
+		assert.doesNotMatch(keyField, /data-key=/, `${markupPath} key field would be saved with the tool state`);
+		assert.match(markup, /data-seg="chatSrc"><button data-val="twitch">Twitch<\/button><button data-val="syth"/, `${markupPath} source switch`);
+	}
+});
+
 test('the inlined brand assets come from public/', () => {
 	const brand = repoFile('src/lib/tools/stream/brand.ts');
 	const assets = [...brand.matchAll(/'([^']+\.(?:svg|png))'/g)].map((match) => match[1]);

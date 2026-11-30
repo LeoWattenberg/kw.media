@@ -86,7 +86,7 @@ function buildStage(L,out){
   st.setProperty('--sc-fg',textOn(state.bg)==='#000000'?'0,0,0':'255,255,255');
   out.push(buildBg(L)); camEls(L,out);
   const B=L.block, b=div('rg sc-block'+(L.center?' center':'')+(sc!==lastSceneBuilt?' enter':'')); place(b,B);
-  const eye=state.eyebrow.trim()||cleanChannel(state.chatChannel);
+  const eye=state.eyebrow.trim()||cleanChannel(state.chatChannel,chatSrc());
   if(eye){const e=el('div','sc-eye',eye);e.style.fontSize=L.fs.eye+'px';b.append(e);}
   const t=div('sc-title'); fitInto(t,txt(sc+'Title'),B.w,Math.round(L.fs.title*2.2),L.fs.title,800,1.04,2); b.append(t);
   const sub=txt(sc+'Sub'); if(sub){const s=el('div','sc-sub',sub);s.style.fontSize=L.fs.sub+'px';b.append(s);}

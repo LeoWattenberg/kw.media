@@ -1,11 +1,15 @@
 ---
-// Twitch connection card used by every chat-enabled kit tool; extra fields go into the slot.
+// Chat connection card used by every chat-enabled kit tool (Twitch, or YouTube through SimpleYTH); extra fields go into the slot.
+// The SimpleYTH key field has no data-key on purpose: the key is kept out of the tool state that is saved, synced, and exported.
 ---
 
 <div class="card">
 	<h3 data-i18n="cardChat"></h3>
-	<label class="field"><span data-i18n="twitchChannel"></span><input type="text" data-key="chatChannel" maxlength="40" data-i18n-ph="twitchPh" autocomplete="off" spellcheck="false" /></label>
+	<div class="field"><span data-i18n="chatSource"></span><div class="seg" data-seg="chatSrc"><button data-val="twitch">Twitch</button><button data-val="syth" data-i18n="srcSyth"></button></div></div>
+	<label class="field"><span id="chatChLabel"></span><input type="text" data-key="chatChannel" maxlength="40" autocomplete="off" spellcheck="false" /></label>
+	<label class="field syth-only" hidden><span data-i18n="sythKey"></span><input type="password" id="chatKey" maxlength="200" data-i18n-ph="sythKeyPh" autocomplete="off" spellcheck="false" /></label>
 	<button id="btnChat" class="small primary"></button>
 	<div class="chat-status" id="chatStatus"><i></i><span></span></div>
+	<p class="hint-text syth-only" hidden data-i18n="sythHint"></p>
 	<slot />
 </div>

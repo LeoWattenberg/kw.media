@@ -22,7 +22,7 @@ de:{
   pasteTitle:'Liste einfügen', pasteText:'Ein Teilnehmer pro Zeile.', pasteAdd:'Hinzufügen', cancel:'Abbrechen',
   helpTitle:'So funktioniert das Turnier',
   help1:'<b>Teilnehmer:</b> 2 bis 32 Einträge, gern mit Bild (einfach Bilder auf die Karte ziehen). Fehlen Plätze bis zur nächsten Zweierpotenz, gibt’s automatisch Freilose.',
-  help2:'<b>Abstimmen:</b> Mit verbundenem Twitch-Chat schreiben Zuschauer 1 oder 2. Die Abstimmung endet per Timer oder mit <kbd>Leertaste</kbd> – die Mehrheit kommt weiter. Du kannst jederzeit selbst entscheiden: <kbd>1</kbd>/<kbd>2</kbd> oder Klick auf die Karte.',
+  help2:'<b>Abstimmen:</b> Mit verbundenem Chat schreiben Zuschauer 1 oder 2. Die Abstimmung endet per Timer oder mit <kbd>Leertaste</kbd> – die Mehrheit kommt weiter. Du kannst jederzeit selbst entscheiden: <kbd>1</kbd>/<kbd>2</kbd> oder Klick auf die Karte.',
   help3:'<b>Ablauf:</b> <kbd>Enter</kbd> holt das nächste Match, <kbd>B</kbd> wechselt zwischen Duell und Turnierbaum, <kbd>Z</kbd> nimmt die letzte Entscheidung zurück. Im Baum kannst du jedes Match direkt anklicken.',
   help4:'<b>Teilen:</b> „Export“ speichert den Turnierbaum als Bild in 1:1, 9:16 oder 16:9 – fürs Social-Posting nach dem Stream.'
 },
@@ -47,7 +47,7 @@ en:{
   pasteTitle:'Paste list', pasteText:'One contestant per line.', pasteAdd:'Add', cancel:'Cancel',
   helpTitle:'How the tournament works',
   help1:'<b>Contestants:</b> 2 to 32 entries, optionally with images (just drop images onto the card). If the count isn’t a power of two, byes are added automatically.',
-  help2:'<b>Voting:</b> with Twitch chat connected, viewers type 1 or 2. The vote ends by timer or with <kbd>Space</kbd> – the majority goes through. You can always decide yourself: <kbd>1</kbd>/<kbd>2</kbd> or click the card.',
+  help2:'<b>Voting:</b> with chat connected, viewers type 1 or 2. The vote ends by timer or with <kbd>Space</kbd> – the majority goes through. You can always decide yourself: <kbd>1</kbd>/<kbd>2</kbd> or click the card.',
   help3:'<b>Flow:</b> <kbd>Enter</kbd> brings up the next match, <kbd>B</kbd> switches between duel and bracket, <kbd>Z</kbd> undoes the last decision. In the bracket you can click any match directly.',
   help4:'<b>Share:</b> “Export” saves the bracket as an image in 1:1, 9:16 or 16:9 – for social posts after the stream.'
 }};

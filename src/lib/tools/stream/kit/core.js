@@ -1,6 +1,6 @@
 /* =====================================================================
    kw.media Stream-Toolkit – gemeinsamer Kern
-   (Branding, Sprachen, Text einpassen, Bühne, Stream-Fenster, Twitch-Chat)
+   (Branding, Sprachen, Text einpassen, Bühne, Stream-Fenster, Chat: Twitch oder SimpleYTH)
    ===================================================================== */
 const KWM_YT='https://www.youtube.com/@koytekwattenbergmedia', KWM_SUB_URL=KWM_YT+'?sub_confirmation=1', KWM_SITE='https://kw.media/';
 /* KWM_BRAND kommt von der Astro-Seite: kw.media-Logos und Favicon aus public/ als Data-URIs */
@@ -37,8 +37,11 @@ de:{
   tagline:'läuft lokal, ohne Werbung', langLabel:'English', langCode:'ENG', help:'Hilfe', gotIt:'Alles klar',
   menuExport:'Export ▾', exp11:'Bild 1:1 <small>Insta · Threads · X</small>', exp916:'Bild 9:16 <small>Story · Shorts</small>', exp169:'Bild 16:9 <small>YouTube · Discord</small>',
   popup:'Stream-Fenster ↗', popupTitle:'Eigenes Fenster für die OBS-Fensteraufnahme', streamView:'Stream-Ansicht <kbd>F</kbd>', streamHint:'<kbd>Esc</kbd> zurück · <kbd>F11</kbd> Vollbild',
-  cardChat:'Chat · Twitch', twitchChannel:'Twitch-Kanal', twitchPh:'deinkanal', connect:'Verbinden', disconnect:'Trennen',
-  stOff:'Nicht verbunden', stConnecting:'Verbinde …', stReconnecting:'Verbindung weg – versuche es erneut …', stOn:'Verbunden mit #{ch}', stError:'Fehler', stNoAnswer:'#{ch} antwortet nicht – Kanalname richtig?', stImpossible:'Verbindung nicht möglich', raw:'{s}', tEnterChannel:'Bitte erst den Twitch-Kanal eintragen',
+  cardChat:'Chat', chatSource:'Quelle', srcSyth:'YouTube · SimpleYTH', twitchChannel:'Twitch-Kanal', twitchPh:'deinkanal', connect:'Verbinden', disconnect:'Trennen',
+  sythChannel:'Kanal in SimpleYTH', sythPh:'Kanalname oder UC…', sythKey:'SimpleYTH-API-Key', sythKeyPh:'syth_…',
+  sythHint:'Liest den YouTube-Chat (und, wenn verknüpft, Twitch) über SimpleYTH. Den Key findest du im SimpleYTH-Dashboard unter /Api. Er bleibt nur in diesem Browser gespeichert und geht nur an SimpleYTH. In einer OBS-Browserquelle trägst du ihn einmal über „Interagieren“ ein.',
+  stOff:'Nicht verbunden', stConnecting:'Verbinde …', stReconnecting:'Verbindung weg – versuche es erneut …', stOn:'Verbunden mit #{ch}', stOnSyth:'Verbunden mit #{ch} über SimpleYTH', stError:'Fehler', stNoAnswer:'#{ch} antwortet nicht – Kanalname richtig?', stImpossible:'Verbindung nicht möglich', raw:'{s}', stRetryWhy:'{s} – versuche es erneut …',
+  stBadKey:'SimpleYTH lehnt den Key ab – im Dashboard unter /Api prüfen', stBadChannel:'#{ch} gehört nicht zu diesem SimpleYTH-Key', tEnterChannel:'Bitte erst den Kanal eintragen', tEnterKey:'Bitte erst den SimpleYTH-Key eintragen',
   cardLayout:'Layout', fFormat:'Format', camSlots:'Cam-Slots', none:'Keine', camFill:'Cam-Fläche',
   fillPlaceholder:'Platzhalter – Cam in OBS drüberlegen', fillTransparent:'Transparent – für OBS-Browserquelle', fillMagenta:'Magenta – Chroma Key (empfohlen)', fillBlue:'Blau – Chroma Key', fillGreen:'Grün – Chroma Key',
   camRing:'Rahmen um die Cam', bgColor:'Hintergrund', accentColor:'Akzent', advanced:'Erweitert', showBrand:'„made with kw.media“ anzeigen',
@@ -52,8 +55,11 @@ en:{
   tagline:'runs locally, no ads', langLabel:'Deutsch', langCode:'DEU', help:'Help', gotIt:'Got it',
   menuExport:'Export ▾', exp11:'Image 1:1 <small>Insta · Threads · X</small>', exp916:'Image 9:16 <small>Story · Shorts</small>', exp169:'Image 16:9 <small>YouTube · Discord</small>',
   popup:'Stream window ↗', popupTitle:'Separate window for OBS window capture', streamView:'Stream view <kbd>F</kbd>', streamHint:'<kbd>Esc</kbd> back · <kbd>F11</kbd> full screen',
-  cardChat:'Chat · Twitch', twitchChannel:'Twitch channel', twitchPh:'yourchannel', connect:'Connect', disconnect:'Disconnect',
-  stOff:'Not connected', stConnecting:'Connecting …', stReconnecting:'Connection lost – retrying …', stOn:'Connected to #{ch}', stError:'Error', stNoAnswer:'#{ch} isn’t responding – is the channel name right?', stImpossible:'Can’t connect', raw:'{s}', tEnterChannel:'Please enter your Twitch channel first',
+  cardChat:'Chat', chatSource:'Source', srcSyth:'YouTube · SimpleYTH', twitchChannel:'Twitch channel', twitchPh:'yourchannel', connect:'Connect', disconnect:'Disconnect',
+  sythChannel:'Channel in SimpleYTH', sythPh:'channel name or UC…', sythKey:'SimpleYTH API key', sythKeyPh:'syth_…',
+  sythHint:'Reads your YouTube chat (and Twitch, if linked) through SimpleYTH. You’ll find the key in the SimpleYTH dashboard under /Api. It’s only stored in this browser and only sent to SimpleYTH. In an OBS browser source, enter it once via “Interact”.',
+  stOff:'Not connected', stConnecting:'Connecting …', stReconnecting:'Connection lost – retrying …', stOn:'Connected to #{ch}', stOnSyth:'Connected to #{ch} via SimpleYTH', stError:'Error', stNoAnswer:'#{ch} isn’t responding – is the channel name right?', stImpossible:'Can’t connect', raw:'{s}', stRetryWhy:'{s} – retrying …',
+  stBadKey:'SimpleYTH rejected the key – check it in the dashboard under /Api', stBadChannel:'#{ch} doesn’t belong to this SimpleYTH key', tEnterChannel:'Please enter your channel first', tEnterKey:'Please enter your SimpleYTH key first',
   cardLayout:'Layout', fFormat:'Format', camSlots:'Cam slots', none:'None', camFill:'Cam area',
   fillPlaceholder:'Placeholder – put your cam on top in OBS', fillTransparent:'Transparent – for an OBS browser source', fillMagenta:'Magenta – chroma key (recommended)', fillBlue:'Blue – chroma key', fillGreen:'Green – chroma key',
   camRing:'Frame around the cam', bgColor:'Background', accentColor:'Accent', advanced:'Advanced', showBrand:'Show “made with kw.media”',
@@ -157,7 +163,7 @@ function applyTheme(){
 
 /* ---------- Zustand, Speichern, Sync ---------- */
 let state=null;
-function commonDefaults(){return {lang:LANG,format:TOOL.formats?TOOL.formats[0]:'16:9',cams:TOOL.hasCams?1:0,camFill:'placeholder',camRing:true,brand:true,bg:KWM_BG,accent:KWM_COLOR,chatChannel:'',chatAuto:false};}
+function commonDefaults(){return {lang:LANG,format:TOOL.formats?TOOL.formats[0]:'16:9',cams:TOOL.hasCams?1:0,camFill:'placeholder',camRing:true,brand:true,bg:KWM_BG,accent:KWM_COLOR,chatSrc:'twitch',chatChannel:'',chatAuto:false};}
 function normalizeCommon(s,o){
   if(!s||typeof s!=='object') return o;
   if(s.lang==='de'||s.lang==='en') o.lang=s.lang;
@@ -166,11 +172,14 @@ function normalizeCommon(s,o){
   if(FILLS.includes(s.camFill)) o.camFill=s.camFill;
   for(const k of ['camRing','brand','chatAuto']) if(typeof s[k]==='boolean') o[k]=s[k];
   if(isHex(s.bg)) o.bg=s.bg; if(isHex(s.accent)) o.accent=s.accent;
+  if(s.chatSrc==='twitch'||s.chatSrc==='syth') o.chatSrc=s.chatSrc;
   if(typeof s.chatChannel==='string') o.chatChannel=s.chatChannel.slice(0,40);
   return o;
 }
 const peers=new Set(); let popupRef=null, saveT=0, bcT=0, saveWarned=false;
 function commit(o={}){
+  /* Quelle umgestellt: die alte Verbindung beenden, neu verbinden nur per Klick */
+  if(chat.want&&chat.src!==chatSrc()){state.chatAuto=false;chatDisconnect(true);}
   if(state.lang!==LANG){const old=LANG;LANG=state.lang;applyLang();if(typeof onLangChanged==='function') onLangChanged(old,LANG);}
   applyTheme();
   if(!o.skipSidebar) renderSidebar();
@@ -195,6 +204,7 @@ window.addEventListener('storage',e=>{if(e.key===TOOL.key&&e.newValue){try{apply
 function renderSidebar(){
   for(const x of $$('[data-key]')){if(x===document.activeElement) continue;const k=x.dataset.key;if(x.type==='checkbox') x.checked=!!state[k];else x.value=state[k]??'';}
   for(const seg of $$('[data-seg]')){const k=seg.dataset.seg;for(const b of seg.children) b.classList.toggle('on',String(state[k])===b.dataset.val);}
+  if($('#chatStatus')) paintChatCard();
   if(typeof renderToolSidebar==='function') renderToolSidebar();
 }
 function bindSidebar(root){
@@ -225,23 +235,41 @@ function applyLang(){
   for(const x of $$('[data-i18n-title]')) x.title=i18n(x.dataset.i18nTitle);
   for(const x of $$('[data-i18n-aria]')) x.setAttribute('aria-label',i18n(x.dataset.i18nAria));
   const lb=$('#btnLang'); lb.replaceChildren(el('span',null,i18n('langLabel')),el('small',null,i18n('langCode')));
-  if($('#chatStatus')) paintChatStatus();
+  if($('#chatStatus')){paintChatCard();paintChatStatus();}
 }
 
-/* ---------- Twitch-Chat (anonym, nur lesen) ---------- */
+/* ---------- Chat (nur lesen): Twitch anonym oder SimpleYTH (YouTube, auch Twitch) ---------- */
 const IRC_URL=(()=>{const u=new URLSearchParams(location.search).get('irc');return u&&/^wss?:\/\/(127\.0\.0\.1|localhost)(:\d+)?\/?$/.test(u)?u:'wss://irc-ws.chat.twitch.tv:443';})();
-const chat={ws:null,want:false,status:'off',retry:0,timer:0,joinT:0,channel:'',msg:null};
-const cleanChannel=c=>String(c||'').trim().toLowerCase().replace(/^https?:\/\/(www\.|m\.)?twitch\.tv\//,'').replace(/^[#@]/,'').replace(/[^a-z0-9_]/g,'').slice(0,25);
+/* SimpleYTH: feste Adresse. Der Key liegt getrennt vom Tool-Zustand im Browser-Speicher und geht nur als PASS-Zeile an SimpleYTH –
+   nie in Adresse, Zustand, Stream-Fenster-Sync oder Export. */
+const SYTH_URL='wss://syth.games-on-sale.de/kwmedia', SYTH_KEY='kwm-syth-key';
+const chat={ws:null,want:false,status:'off',retry:0,timer:0,joinT:0,channel:'',src:'twitch',msg:null,seen:new Set()};
+const chatSrc=()=>state.chatSrc==='syth'?'syth':'twitch';
+function sythKey(){try{return localStorage.getItem(SYTH_KEY)||'';}catch(e){return '';}}
+function setSythKey(v){try{if(v) localStorage.setItem(SYTH_KEY,v);else localStorage.removeItem(SYTH_KEY);}catch(e){}}
+const cleanChannel=(c,src)=>{const s=String(c||'').trim();return src==='syth'
+  ?s.replace(/^https?:\/\/(www\.|m\.)?youtube\.com\/(channel\/)?/i,'').replace(/^[#@]/,'').replace(/[^\w.-]/g,'').slice(0,40)
+  :s.toLowerCase().replace(/^https?:\/\/(www\.|m\.)?twitch\.tv\//,'').replace(/^[#@]/,'').replace(/[^a-z0-9_]/g,'').slice(0,25);};
+const chatReady=()=>!!cleanChannel(state.chatChannel,chatSrc())&&(chatSrc()!=='syth'||!!sythKey());
+/* Jede Zeile endet mit \r\n: SimpleYTH wertet Zeilen ohne nicht aus, Twitch nimmt beides. */
+function ircSend(ws,line){try{ws.send(line+'\r\n');}catch(e){}}
 function setChatStatus(st,key,params){chat.status=st;chat.msg=key?[key,params]:null;paintChatStatus();if(typeof onChatStatus==='function') onChatStatus(st);}
 function paintChatStatus(){
   const box=$('#chatStatus'); if(!box) return; const st=chat.status;
   box.className='chat-status '+({on:'on',connecting:'wait',reconnecting:'wait',error:'err'}[st]||'');
-  box.querySelector('span').textContent=chat.msg?i18n(chat.msg[0],chat.msg[1]):i18n({off:'stOff',connecting:'stConnecting',reconnecting:'stReconnecting',on:'stOn',error:'stError'}[st],{ch:chat.channel});
+  box.querySelector('span').textContent=chat.msg?i18n(chat.msg[0],chat.msg[1]):i18n({off:'stOff',connecting:'stConnecting',reconnecting:'stReconnecting',on:chat.src==='syth'?'stOnSyth':'stOn',error:'stError'}[st],{ch:chat.channel});
   const b=$('#btnChat'); if(b){b.textContent=i18n(chat.want?'disconnect':'connect'); b.classList.toggle('primary',!chat.want);}
 }
+function paintChatCard(){
+  const syth=chatSrc()==='syth', lab=$('#chatChLabel'), inp=$('[data-key=chatChannel]');
+  if(lab) lab.textContent=i18n(syth?'sythChannel':'twitchChannel');
+  if(inp) inp.placeholder=i18n(syth?'sythPh':'twitchPh');
+  for(const x of $$('.syth-only')) x.hidden=!syth;
+}
 function chatConnect(){
-  const ch=cleanChannel(state.chatChannel); if(!ch){toast(i18n('tEnterChannel'));return;}
-  chatDisconnect(true); chat.channel=ch; chat.want=true; chat.retry=0;
+  const src=chatSrc(), ch=cleanChannel(state.chatChannel,src); if(!ch){toast(i18n('tEnterChannel'));return;}
+  if(src==='syth'&&!sythKey()){toast(i18n('tEnterKey'));const k=$('#chatKey');if(k) k.focus();return;}
+  chatDisconnect(true); chat.src=src; chat.channel=ch; chat.want=true; chat.retry=0;
   if(!state.chatAuto){state.chatAuto=true;commit({skipSidebar:true});}
   openSocket();
 }
@@ -251,18 +279,28 @@ function chatDisconnect(silent){
   if(!silent&&state.chatAuto){state.chatAuto=false;commit({skipSidebar:true});}
   setChatStatus('off');
 }
+/* Key oder Kanal abgelehnt: nicht weiter probieren, sondern die Ursache stehen lassen */
+function chatFail(key,params){
+  chat.want=false; clearTimeout(chat.timer); clearTimeout(chat.joinT);
+  const ws=chat.ws; chat.ws=null; if(ws){try{ws.close();}catch(e){}}
+  setChatStatus('error',key,params);
+}
 function openSocket(){
   setChatStatus(chat.retry?'reconnecting':'connecting');
-  let ws; try{ws=new WebSocket(IRC_URL);}catch(e){setChatStatus('error','stImpossible');return;}
+  const syth=chat.src==='syth';
+  let ws; try{ws=new WebSocket(syth?SYTH_URL:IRC_URL);}catch(e){setChatStatus('error','stImpossible');return;}
   chat.ws=ws;
-  ws.onopen=()=>{ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands');ws.send('PASS SCHMOOPIIE');ws.send('NICK justinfan'+(10000+Math.floor(Math.random()*80000)));ws.send('JOIN #'+chat.channel);
+  ws.onopen=()=>{
+    for(const l of ['CAP REQ :twitch.tv/tags twitch.tv/commands','PASS '+(syth?sythKey():'SCHMOOPIIE'),'NICK justinfan'+(10000+Math.floor(Math.random()*80000)),'JOIN #'+chat.channel]) ircSend(ws,l);
     clearTimeout(chat.joinT);chat.joinT=setTimeout(()=>{if(chat.ws===ws&&chat.status!=='on') setChatStatus('error','stNoAnswer',{ch:chat.channel});},8000);};
   ws.onmessage=e=>{if(chat.ws!==ws) return;for(const line of String(e.data).split('\r\n')) if(line) onIrc(line,ws);};
   ws.onclose=()=>{if(chat.ws!==ws) return;chat.ws=null;clearTimeout(chat.joinT);
-    if(chat.want){const d=Math.min(30000,1000*2**Math.min(chat.retry++,5));setChatStatus('reconnecting');chat.timer=setTimeout(()=>{if(chat.want) openSocket();},d);}else setChatStatus('off');};
+    if(chat.want){const why=chat.status==='error'&&chat.msg&&chat.msg[0]==='raw'?chat.msg[1].s:'', d=Math.min(30000,1000*2**Math.min(chat.retry++,5));
+      setChatStatus('reconnecting',why?'stRetryWhy':null,why?{s:why}:null);chat.timer=setTimeout(()=>{if(chat.want) openSocket();},d);}
+    else setChatStatus('off');};
 }
 function onIrc(line,ws){
-  if(line.startsWith('PING')){try{ws.send('PONG'+line.slice(4));}catch(e){}return;}
+  if(line.startsWith('PING')){ircSend(ws,'PONG'+line.slice(4));return;}
   let rest=line; const tags={};
   if(rest[0]==='@'){const i=rest.indexOf(' ');for(const kv of rest.slice(1,i).split(';')){const j=kv.indexOf('=');tags[kv.slice(0,j)]=kv.slice(j+1);}rest=rest.slice(i+1);}
   const m=/^(?::(\S+) )?(\S+)(?: (.*?))?(?: :(.*))?$/.exec(rest); if(!m) return;
@@ -270,10 +308,21 @@ function onIrc(line,ws){
   if(cmd==='ROOMSTATE'||cmd==='366'||(cmd==='JOIN'&&/^justinfan/.test(prefix))){if(chat.status!=='on'){clearTimeout(chat.joinT);chat.retry=0;setChatStatus('on');}return;}
   if(cmd==='RECONNECT'){try{ws.close();}catch(e){}return;}
   if((cmd==='CLEARCHAT'||cmd==='CLEARMSG')&&typeof onChatClear==='function'){onChatClear({id:cmd==='CLEARMSG'?(tags['target-msg-id']||''):'',user:cmd==='CLEARCHAT'?trail.trim().toLowerCase():'',all:cmd==='CLEARCHAT'&&!trail.trim()});return;}
-  if(cmd==='NOTICE'&&/fail|invalid|banned|suspend|unavailable/i.test(trail)){setChatStatus('error','raw',{s:trail.slice(0,90)});return;}
+  if(cmd==='NOTICE'){
+    if(chat.src==='syth'&&/authentication failed/i.test(trail)){chatFail('stBadKey');return;}
+    if(chat.src==='syth'&&/invalid channel/i.test(trail)){chatFail('stBadChannel',{ch:chat.channel});return;}
+    if(/fail|invalid|banned|suspend|unavailable/i.test(trail)){
+      clearTimeout(chat.joinT); setChatStatus('error','raw',{s:trail.slice(0,90)});
+      /* SimpleYTH lässt den Socket offen; ein neuer Anlauf mit Backoff ist laut Doku robuster */
+      if(chat.src==='syth'){try{ws.close();}catch(e){}}
+    }
+    return;
+  }
   if(cmd==='PRIVMSG'&&typeof onChatMessage==='function'){
+    const id=tags.id||'';
+    if(id){if(chat.seen.has(id)) return;chat.seen.add(id);if(chat.seen.size>500) chat.seen.delete(chat.seen.values().next().value);}
     const badges=tags.badges||'';
-    onChatMessage({user:prefix.split('!')[0],name:(tags['display-name']||'').replace(/\\s/g,' ')||prefix.split('!')[0],text:trail,mod:/(^|,)(moderator|broadcaster)\//.test(badges),broadcaster:/(^|,)broadcaster\//.test(badges),sub:/(^|,)(subscriber|founder)\//.test(badges),vip:/(^|,)vip\//.test(badges),color:/^#[0-9a-f]{6}$/i.test(tags.color||'')?tags.color:'',emotes:tags.emotes||'',id:tags.id||'',source:'twitch'});
+    onChatMessage({user:prefix.split('!')[0],name:(tags['display-name']||'').replace(/\\s/g,' ')||prefix.split('!')[0],text:trail,mod:/(^|,)(moderator|broadcaster)\//.test(badges),broadcaster:/(^|,)broadcaster\//.test(badges),sub:/(^|,)(subscriber|founder)\//.test(badges),vip:/(^|,)vip\//.test(badges),color:/^#[0-9a-f]{6}$/i.test(tags.color||'')?tags.color:'',emotes:tags.emotes||'',id,source:/@youtube$/i.test(prefix)?'youtube':'twitch'});
   }
 }
 
@@ -324,6 +373,8 @@ function coreBind(){
   const side=$('.side'); if(side) bindSidebar(side);
   if($('#btnChat')) $('#btnChat').onclick=()=>{chat.want?chatDisconnect(false):chatConnect();};
   const cc=$('[data-key=chatChannel]'); if(cc) cc.addEventListener('keydown',e=>{if(e.key==='Enter'&&!chat.want){e.preventDefault();e.target.blur();chatConnect();}});
+  /* Key-Feld ohne data-key: es gehört nicht zum Tool-Zustand */
+  const ck=$('#chatKey'); if(ck){ck.value=sythKey();ck.addEventListener('input',()=>setSythKey(ck.value.trim()));ck.addEventListener('keydown',e=>{if(e.key==='Enter'&&!chat.want){e.preventDefault();ck.blur();chatConnect();}});}
   $('#btnStream').onclick=()=>toggleStream(true);
   $('#btnPopup').onclick=()=>{
     const sz=(TOOL.popupSize&&TOOL.popupSize(state))||[1280,720];
@@ -358,5 +409,5 @@ function coreStart(){
   commit({fromPeer:true});
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(refresh);
   if(IS_STREAM_WIN&&window.opener){peers.add(window.opener);try{window.opener.postMessage({kwm:'hello'},'*');}catch(e){}}
-  if(state.chatAuto&&state.chatChannel&&$('#chatStatus')&&!(IS_STREAM_WIN&&window.opener)) chatConnect();
+  if(state.chatAuto&&$('#chatStatus')&&chatReady()&&!(IS_STREAM_WIN&&window.opener)) chatConnect();
 }

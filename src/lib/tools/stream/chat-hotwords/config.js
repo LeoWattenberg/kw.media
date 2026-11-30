@@ -14,7 +14,7 @@ de:{
   stWin:'letzte {w} s', stRate:'{r} Nachr./Min.', stPeople:'{p} aktiv', stEmpty:'Warte auf den Chat …',
   tIgnored:'„{w}“ wird ab jetzt ignoriert',
   helpTitle:'So funktionieren Hotwords',
-  help1:'<b>Chat verbinden:</b> Twitch-Kanal eintragen, „Verbinden“ – kein Login nötig. Zum Ausprobieren gibt’s die Demo.',
+  help1:'<b>Chat verbinden:</b> Twitch-Kanal eintragen, „Verbinden“ – kein Login nötig. YouTube geht über SimpleYTH mit deinem Key. Zum Ausprobieren gibt’s die Demo.',
   help2:'<b>Was gezählt wird:</b> Alles, was in den letzten Sekunden geschrieben wurde – nach Wörtern (Emotes wie „LUL“ oder „W“ zählen einzeln) oder nach ganzen Nachrichten. Mit „Eine Stimme pro Person“ zählt jeder Nutzer pro Wort nur einmal, Spammer verzerren also nichts.',
   help3:'<b>Ins Bild:</b> „Hochkant“ passt an den Rand, „Leiste“ oben oder unten ins Bild. Als OBS-Browserquelle mit „Karte, Rest transparent“ – oder per Fensteraufnahme mit „Karte auf Magenta“ und Chroma Key.'
 },
@@ -31,7 +31,7 @@ en:{
   stWin:'last {w} s', stRate:'{r} msgs/min', stPeople:'{p} active', stEmpty:'Waiting for chat …',
   tIgnored:'Ignoring “{w}” from now on',
   helpTitle:'How Hotwords works',
-  help1:'<b>Connect chat:</b> enter your Twitch channel and hit “Connect” – no login needed. Use the demo to try it out.',
+  help1:'<b>Connect chat:</b> enter your Twitch channel and hit “Connect” – no login needed. YouTube works through SimpleYTH with your key. Use the demo to try it out.',
   help2:'<b>What gets counted:</b> everything written in the last seconds – by words (emotes like “LUL” or “W” count individually) or by whole messages. With “One vote per person” each user counts once per word, so spammers can’t skew it.',
   help3:'<b>On screen:</b> “Panel” fits along the side, “Bar” at the top or bottom. As an OBS browser source use “Card, rest transparent” – or a window capture with “Card on magenta” and a chroma key.'
 }};
