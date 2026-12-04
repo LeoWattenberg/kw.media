@@ -9,6 +9,7 @@ modified: "2023-07-15T11:17:14"
 locale: "de"
 translationKey: "video:x5gky3Kg6Ow"
 category: "news-video"
+relatedPosts: ["/youtube-tipps-de/ai-titel-tool-filter-fur-playlisten-und-mehr-youtube-updates/", "/youtube-tipps-de/youtube-ubersetzt-bereits-ihre-titel-schlecht-youtube-studio/", "/youtube-tipps-de/youtube-faq-multi-aspekt-streams-fan-communities-auf-dem-desktop-und-veo-3-ai/"]
 image: "https://i.ytimg.com/vi/x5gky3Kg6Ow/maxresdefault.jpg"
 authorName: "Martin Koytek"
 sourceUrl: "https://www.youtube.com/watch?v=x5gky3Kg6Ow"
