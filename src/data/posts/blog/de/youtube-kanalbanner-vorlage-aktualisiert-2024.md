@@ -2,7 +2,7 @@
 id: 3207
 slug: "youtube-kanalbanner-vorlage-aktualisiert-2024"
 path: "/youtube-tipps-de/youtube-kanalbanner-vorlage-aktualisiert-2024/"
-title: "YouTube-Kanalbanner-Vorlage (AKTUALISIERT 2024)"
+title: "YouTube-Kanalbanner-Vorlage (AKTUALISIERT 2026)"
 excerpt: "Kostenlose Vorlagen für dein YouTube-Kanalbanner, als Bild und als Video, mit sicheren Bereichen für Computer, Handy und Fernseher."
 date: "2023-08-02T18:49:02"
 modified: "2026-12-22T19:00:00"

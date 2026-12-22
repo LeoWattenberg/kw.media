@@ -2,7 +2,7 @@
 id: 2325
 slug: "youtube-channel-banner-template-updated-2024"
 path: "/youtube-tips-en/youtube-channel-banner-template-updated-2024/"
-title: "YouTube Channel Banner Template (UPDATED 2024)"
+title: "YouTube Channel Banner Template (UPDATED 2026)"
 excerpt: "Download free templates for your YouTube channel banner, as an image and as a video, with safe areas for desktop, mobile and TV."
 date: "2023-08-02T18:49:02"
 modified: "2026-12-22T19:00:00"
