@@ -41,6 +41,12 @@ Du willst ein Video-Banner bauen? Dafür gelten andere Maße. Hier geht es zur [
 
 YouTube führt gerade Video-Banner ein, die als Schleife laufen. Sie werden nicht wie das Bild auf einen Streifen zugeschnitten, deshalb passt die Vorlage oben dafür nicht. Text in der Bildmitte landet hinter deinem Kanalnamen.
 
+Im Video (auf Englisch) zeigt Martin, wie wir den sicheren Bereich gemessen haben und wie du das Banner in YouTube Studio einrichtest:
+
+<figure><div>
+<div class="nv-iframe-embed"><iframe title="YouTube Video Banner Size and Safe Area (Free Template)" width="1200" height="675" src="https://www.youtube.com/embed/Kq7mvomWqZk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+</div></figure>
+
 ![Vorlage für YouTube-Video-Banner mit sicherem Bereich](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_preview.png)
 
 *Vorlage als transparentes PNG herunterladen (Beschriftung auf Englisch): [4K](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_3840x2160.png), [1440p](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_2560x1440.png), [1080p](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_1920x1080.png)*

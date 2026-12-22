@@ -41,6 +41,12 @@ Making a video banner? That needs different measurements. Go to the [video banne
 
 YouTube is rolling out looping video banners. They are not cut down to a strip like the image banner, so the template above doesn't work for them. Text in the middle of the frame ends up behind your channel name.
 
+In the video, Martin shows how we measured the safe area and how to set up the banner in YouTube Studio:
+
+<figure><div>
+<div class="nv-iframe-embed"><iframe title="YouTube Video Banner Size and Safe Area (Free Template)" width="1200" height="675" src="https://www.youtube.com/embed/Kq7mvomWqZk?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+</div></figure>
+
 ![youtube video banner template with safe area](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_preview.png)
 
 *Download the template as a transparent PNG: [4K](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_3840x2160.png), [1440p](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_2560x1440.png), [1080p](/assets/wp-content/uploads/2026/12/KWMedia_Video-Banner_Template_1920x1080.png)*
