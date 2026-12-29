@@ -5,7 +5,7 @@ path: "/youtube-tips-en/7-ways-creators-make-money-beyond-youtube-ads/"
 title: "7 Ways Creators Make Money (Beyond YouTube Ads!)"
 excerpt: "Here are seven ways creators are earning money right now. Sure, you might know a few of these, but there's a good chance you were looking at at least one of them."
 date: "2025-06-17T09:28:44"
-modified: "2025-06-17T09:28:44"
+modified: "2026-12-30T00:45:00"
 locale: "en"
 translationKey: "video:c_wnvd3Ru0A"
 category: "short-tutorial"
@@ -28,7 +28,7 @@ postCta:
 <!-- kwm:article:start -->
 ## Diversifying Your Income as a Creator
 
-While many creators start their journey focusing on ad revenue, relying on a single stream of income can be risky. To build a sustainable business, it is essential to explore various [monetization strategies](/en/creator/) that leverage your unique skills and community. Whether you are just starting out or looking to scale, here are seven ways creators are earning money right now.
+While many creators start their journey focusing on ad revenue, relying on a single stream of income can be risky. To build a sustainable business, it is essential to explore various [monetization strategies](/en/creator/) that leverage your unique skills and community. Whether you are just starting out or looking to scale, here are seven ways creators are earning money right now. How much of every euro or dollar actually reaches you from each of them, I calculated in [this comparison for 2027](/en/creator-money/).
 
 ## 1. Platform-Direct Revenue
 The most immediate way to monetize is through the platforms where you host your content. This typically begins with ad revenue, but modern platforms offer several integrated features to increase earnings. For YouTube creators, this includes tools like Super Thanks and [YouTube memberships](/youtube-tips-en/elevate-your-channel-with-memberships/), which allow viewers to support your work directly through the interface.

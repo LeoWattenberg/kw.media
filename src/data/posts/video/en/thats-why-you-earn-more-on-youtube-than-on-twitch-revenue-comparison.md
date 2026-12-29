@@ -5,7 +5,7 @@ path: "/youtube-tips-en/thats-why-you-earn-more-on-youtube-than-on-twitch-revenu
 title: "That's why you earn more on YouTube than on Twitch | Revenue Comparison"
 excerpt: "Compare digital revenue on YouTube and Twitch and calculate how much Creators actually receive after fees."
 date: "2022-06-13T15:00:20"
-modified: "2022-06-13T15:00:20"
+modified: "2026-12-30T00:45:00"
 locale: "en"
 translationKey: "video:1dTIcDQb0pY"
 category: "video-tutorial"
@@ -31,6 +31,10 @@ postCta:
 ---
 
 <!-- kwm:article:start -->
+**Update, December 2026:** This article is based on my video from June 2022, and three things in it were wrong. I took 19% off the price for VAT instead of dividing by 1.19. The Twitch rows mixed two different sub prices. And I counted a Bit as one euro cent, but Twitch pays one US cent.
+
+I've redone the whole calculation for 2027, now with TikTok, Kick and the money you earn outside the platforms. The answer has changed as well: at the same 70% share, fans on YouTube don't bring you more than fans on Twitch. Twitch's default 50/50 is still worse. The new video, all the sources and the full calculation are on [this page](/en/creator-money/).
+
 ## Understanding Net Revenue: YouTube vs. Twitch
 
 When a viewer sends a donation or signs up for a subscription, it is easy to assume that the amount they pay is the amount the Creator receives. However, there is a significant difference between the gross payment made by a user and the net amount that actually hits a Creator's bank account. 

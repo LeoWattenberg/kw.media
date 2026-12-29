@@ -5,7 +5,7 @@ path: "/youtube-tipps-de/youtube-monetarisierungsanforderungen-verdoppelt-creato
 title: "YouTube-Monetarisierungsanforderungen verdoppelt? | Creator News"
 excerpt: "Ab dem 1. Februar 2027 verdoppelt YouTube die Zugangsvoraussetzungen für das YouTube-Partnerprogramm. Um Einnahmen aus Werbung zu erzielen, benötigen neue Creator künftig 8.000 qualifizierte lange Sehstunden in den letzten 365 Tagen..."
 date: "2026-08-15T11:28:26"
-modified: "2026-08-15T11:28:26"
+modified: "2026-12-30T00:45:00"
 locale: "de"
 translationKey: "video:ENLBKsbO9ZI"
 category: "news-video"
@@ -47,6 +47,8 @@ Neben den neuen Eintrittshürden gibt es eine kritische administrative Aufgabe f
 
 Hier ist höchste Aufmerksamkeit geboten: Du musst das aktualisierte Modul für den **Zusatz zum Handelsvertrag** im YouTube Studio manuell akzeptieren. Die Frist hierfür ist der **31. Januar 2027**. Solltest du diese Deadline verpassen, wird YouTube deine Einnahmen aus der Fan-Finanzierung einfrieren, bis die Unterschrift vorliegt. Da dies bereits jetzt möglich ist, empfiehlt es sich, diesen Schritt zeitnah zu erledigen, um spätere Zahlungsausfälle zu vermeiden. An der eigentlichen Einnahmenaufteilung bei der Fan-Finanzierung ändert sich durch diese Aktualisierung nichts.
 
+**Update, Dezember 2026:** Das betrifft nicht nur alte Verträge. Alle Partner müssen die neuen YPP-Bedingungen bis zum 31. Januar 2027 im YouTube Studio annehmen. Das Handelsmodul kommt dazu, wenn du die Fan-Finanzierung vor 2023 eingeschaltet hast. Verpasst du den Termin, bleibst du zwar im Programm, verdienst mit den betroffenen Funktionen aber nichts, bis du annimmst. YouTube erklärt das [auf dieser Hilfeseite](https://support.google.com/youtube/answer/12843009?hl=de).
+
 ### Das Ende des "Ruhezustands": Neue Aktivitätsanforderungen
 
 Eine der einschneidendsten Änderungen betrifft bestehende Mitglieder des YouTube-Partnerprogramms. Bisher war es oft möglich, Kanäle in einem gewissen Zustand zu belassen, ohne kontinuierlich neuen Content zu liefern, und dennoch den Monetarisierungsstatus zu behalten. Damit ist Schluss: Inaktive Kanäle können nicht mehr einfach "ruhen".
@@ -75,6 +77,8 @@ Diese massiven Änderungen sind kein Zufall, sondern ein strategischer Shift von
 Nun ist dieser Markt gesättigt. Die Gewinnmargen bei Kurzform-Werbung sind deutlich geringer als bei klassischen Langform-Videos. Alphabet geht nun dazu über, "das Fett abzuschneiden". Durch die Bereinigung von inaktiven Kanälen, automatisierten Inhalten ("Müll") und Low-Margin-Content werden die Bilanzen bereinigt und die Gewinnmargen künstlich angehoben.
 
 ### Fazit für deine Strategie
+
+Was die einzelnen Einnahmequellen wert sind und wie viel davon pausiert, wenn du die Frist verpasst, habe ich für drei Beispielkanäle durchgerechnet, [im Video mit allen Quellen (auf Englisch)](/en/creator-money/).
 
 Wenn dein aktuelles Geschäftsmodell auf passivem Einkommen aus alten Videos oder dem massenhaften Hochladen von Kurzform-Füllinhalten basiert, ist dieses Modell Anfang 2027 hinfällig. Die Ära der Subventionen endet.
 

@@ -5,7 +5,7 @@ path: "/youtube-tips-en/youtube-earns-on-you-before-it-pays-you/"
 title: "YouTube Earns on You Before It Pays You"
 excerpt: "What does a small channel cost YouTube before it's in the Partner Program? About $6 a year for long-form at today's threshold. The math, and what YouTube earns on you in the meantime."
 date: "2026-11-25T08:49:58"
-modified: "2026-11-25T08:49:58"
+modified: "2026-12-30T00:45:00"
 locale: "en"
 translationKey: "video:h_shaFXu6AE"
 category: "news-video"
@@ -124,7 +124,7 @@ YouTube's Terms of Service have a section called "Right to Monetize". In the US 
 
 With Shorts it's clearer. The ads in the feed play between videos, no matter whose Short comes next. The money is pooled, and the part that falls on non-monetized creators pays for music licenses or stays with YouTube.
 
-My own numbers from Defender833: about 580,000 Shorts views in 12 months got me around 65 euros. Creators get 45% of their share of the pool, so my full share was about 25 cents per 1,000 views. Take a creator who isn't monetized yet and does [10 million Shorts views to qualify](/youtube-tips-en/how-to-get-into-the-partner-program-with-youtube-shorts/). At my rate that's about 2,500 euros that YouTube keeps or spends on music, against roughly 15 dollars of hosting. That's one German gaming channel, so your rate may be different.
+My own numbers from Defender833: about 580,000 Shorts views in 12 months got me around 65 euros. Creators get 45% of their share of the pool, so my full share was about 25 cents per 1,000 views. Take a creator who isn't monetized yet and does [10 million Shorts views to qualify](/youtube-tips-en/how-to-get-into-the-partner-program-with-youtube-shorts/). At my rate that's about 2,500 euros that YouTube keeps or spends on music, against roughly 15 dollars of hosting. That's one German gaming channel, so your rate may be different. What creators get from ads, pools, fans and sponsors is in [my big comparison with all sources](/en/creator-money/).
 
 ## So hosting isn't the reason
 
