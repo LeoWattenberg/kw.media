@@ -5,7 +5,7 @@ path: "/youtube-tips-en/lets-talk-about-youtube-money-and-sponsorships-for-youtu
 title: "Let’s talk about money & sponsorships!"
 excerpt: "A practical guide to sponsorships for YouTube creators, including pricing, negotiation, deliverables and valuing niche audiences."
 date: "2021-06-19T10:50:21"
-modified: "2023-03-17T12:57:29"
+modified: "2026-12-30T07:30:00"
 locale: "en"
 category: "blog"
 tags: ["Monetization Strategies", "YouTube Partner Program", "Sponsorships", "Pricing Negotiation", "Market Value", "Production Costs", "Content Valuation", "CPM Rates", "Invoice Management", "Payment Terms"]
@@ -18,6 +18,10 @@ postCta:
   pagePath: "/en/creator/"
   pageTitle: "Creator Services"
 ---
+
+**Update, December 2026:** This article is from 2021, and two parts of it had to be fixed. The VAT calculation was wrong: to add 19%, you multiply by 1.19 instead of dividing by 0.81. And the price list went back to 2017, so there are current numbers here now.
+
+Sponsorships are only one part of what creators earn. [Our new video](https://www.youtube.com/watch?v=dak_5IsyTN8) goes through all of it for 2027, from ads and fans to courses and affiliate links. You'll find all the sources and the full calculation on [this page](/en/creator-money/).
 
 You are a creator and a company wants to work with you. Great! Don’t undersell yourself.
 
@@ -33,15 +37,31 @@ Even if you think you don’t have any value yet because you’re just a small c
 
 ## Market value
 
-**‘Market Value’** is the other big part of [how to price your content](/youtube-tips-en/how-to-find-the-right-price-for-a-sponsorship/). Your market value basically depends on how many people you’re reaching and how engaged the people are who you do reach. For example, if you are a pro gamer and have people wanting to buy whatever gear it is you use, your audience is much more valuable to a company than, say, a casual laid-back let’s player. Further, different types of content tend to get quite different payouts. The following list contains ***CPM values***, meaning money paid per 1000 views your video is getting. These are values collected by the experience of our company and backed by the sales PDF of Mediakraft MCN from 2017 (which are similar, see [source](http://web.archive.org/web/20210126213356/http://static.mediakraft.net/de/sales/produktkraft-vermarktung-gmbh_preisliste-2017.pdf)).
+**‘Market Value’** is the other big part of [how to price your content](/youtube-tips-en/how-to-find-the-right-price-for-a-sponsorship/). Your market value basically depends on how many people you’re reaching and how engaged the people are who you do reach. For example, if you are a pro gamer and have people wanting to buy whatever gear it is you use, your audience is much more valuable to a company than, say, a casual laid-back let’s player. Further, different types of content tend to get quite different payouts.
 
-- Integrated PreRoll ~ 40-55€
-- Sponsored Video ~ 50-70€
-- Brand integration ~ 80€
-- Shoutout ~ 55€
-- Product placement ~ 40€
-- Stories (instagram/youtube/snapchat/tiktok) ~ 15-25€
-- Twitter post/thread ~ 10€
+There is no audited price study for sponsorships, neither for Germany nor internationally. What you can find are rate cards from agencies and tool providers. The following list contains ***CPM values***, meaning money paid per 1,000 views the brand can expect. We checked them in December 2026.
+
+US rate cards ([SponsorJuice](https://www.sponsorjuice.com/blog/youtube-sponsorship-rate-card-2026/), [OutlierKit](https://outlierkit.com/resources/youtube-sponsorship-rates/)):
+
+- YouTube integration of about 60 seconds, gaming ~ $12-30
+- The same integration, lifestyle ~ $15-28
+- The same integration, tech ~ $25-45
+- The same integration, finance ~ $30-60
+- Dedicated YouTube video ~ 1.3 to 2 times the price of an integration
+- YouTube Short ~ 25-60% of the price of an integration
+
+Germany ([OMR](https://omr.com/de/reviews/contenthub/influencer-preisliste), in German):
+
+- YouTube video ~ 60-100€
+- Instagram Reel or TikTok ~ 25-50€
+- Instagram Story ~ 20-50€
+- Instagram post ~ 20-30€
+
+The German numbers come from a sponsored article written for brands. Most likely they show what the brand pays in total, including the agency, production and usage rights, so don't expect all of that to reach you.
+
+Twitch streams are priced by average viewers instead. With 50 to 500 of them, about $50-300 per hour is typical ([Sponsorship.so](https://sponsorship.so/twitch-sponsorship-calculator)).
+
+And what gets paid in the end is often less than what creators ask for. On the marketplace Collabstr, YouTube creators asked for $311 per deal on average and got $255 ([PocketGamer.biz](https://www.pocketgamer.biz/youtube-gaming-creators-command-23-higher-deal-rates-than-twitch/)). We go through the prices for streams and videos in the [sponsorship chapter of the video](https://www.youtube.com/watch?v=dak_5IsyTN8&t=2197s).
 
 Keep in mind these aren’t fixed values so you might be able to get better deals with clever negotiations. You can always contact an agency to handle negotiations for you as well if you don’t feel comfortable or would rather spend your time creating awesome content.
 
@@ -49,8 +69,15 @@ Seasonal market behavior means rising CPMs around the end of a quarter with the 
 
 ## Taxes
 
-Once you summed up the production costs and market value, don’t forget to add **taxes** so divide the sum by (1-X) where X is the local sales tax. For me in Germany, it would be 19% VAT so dividing by 0.81 will give us the right value to write onto our bill.
+Once you summed up the production costs and market value, don’t forget the **taxes**. What you have so far is your net price, and VAT may have to go on top. If you’re based in Germany, it depends on you and on who is paying:
 
-On that note: ALWAYS write an **invoice** with a payment deadline so you can enforce it if necessary. Remember to insist on an upfront deposit when handling large projects so you don’t put in 80 work hours just to get it canceled in the last second. A typical split would be half the payment upfront and half of it once the project is delivered.
+- **German client:** Add 19% VAT, so multiply your net price by 1.19. 1,000€ net becomes 1,190€ on the invoice. The 190€ aren’t yours, you pass them on to the tax office.
+- **You’re a small business (Kleinunternehmer):** You don’t add any VAT.
+- **Business client in another EU country:** Your invoice has no German VAT, but it needs a reverse charge note.
+- **Business client in the US:** Usually no German VAT either. Withholding tax can be deducted from your fee though, so clear that up before you sign.
+
+The [chamber of commerce in Munich](https://www.ihk-muenchen.de/ratgeber/steuern/steuerarten/umsatzsteuer/dienstleistungen-ueber-die-grenze/) explains the rules for clients abroad (in German). If you live somewhere else, your local rules apply. And if you’re not sure, ask a tax advisor before you write the invoice.
+
+On that note: ALWAYS write an **invoice** with a payment deadline so you can enforce it if necessary. Put that deadline into the contract as well. 30 days is still the most common, but brands are asking for 45, 60 or even 90 days [more and more often](https://digiday.com/future-of-tv/future-of-tv-briefing-the-creators-economys-very-loud-dirty-little-secret-of-brands-late-delayed-payments/), and until then you’re the one paying for the production. Remember to insist on an upfront deposit when handling large projects so you don’t put in 80 work hours just to get it canceled in the last second. A typical split would be half the payment upfront and half of it once the project is delivered.
 
 If you have any follow up questions: feel free to ask in the comments or via [discord](https://discord.gg/youtubegaming).
