@@ -5,7 +5,7 @@ path: "/youtube-tipps-de/youtube-verdient-an-dir-bevor-es-dich-bezahlt/"
 title: "YouTube verdient an dir, bevor es dich bezahlt"
 excerpt: "Was kostet ein kleiner Kanal YouTube, bevor er im Partnerprogramm ist? Rund 6 Dollar im Jahr für Long-form an der heutigen Schwelle. Die Rechnung, und was YouTube solange an dir verdient."
 date: "2026-11-25T08:49:58"
-modified: "2026-11-25T08:49:58"
+modified: "2026-12-30T00:45:00"
 locale: "de"
 translationKey: "video:h_shaFXu6AE"
 category: "news-video"
@@ -124,7 +124,7 @@ In den Nutzungsbedingungen von YouTube gibt es den Abschnitt „Right to Monetiz
 
 Bei Shorts ist es klarer. Die Werbung im Feed läuft zwischen den Videos, egal wessen Short als Nächstes kommt. Das Geld landet in einem Topf, und der Teil, der auf nicht monetarisierte Creator entfällt, bezahlt Musiklizenzen oder bleibt bei YouTube.
 
-Meine eigenen Zahlen von Defender833: Rund 580.000 Shorts-Aufrufe in 12 Monaten haben mir etwa 65 Euro gebracht. Creator bekommen 45 % ihres Anteils am Topf, mein voller Anteil lag also bei rund 25 Cent pro 1.000 Aufrufe. Nimm einen Creator, der noch nicht monetarisiert ist und [10 Millionen Shorts-Aufrufe für die Schwelle](/youtube-tipps-de/so-kommst-du-mit-youtube-shorts-ins-partner-programm/) macht. Bei meinem Wert wären das etwa 2.500 Euro, die YouTube behält oder für Musik ausgibt, gegenüber rund 15 Dollar Hosting. Das ist ein deutscher Gaming-Kanal, dein Wert kann anders aussehen.
+Meine eigenen Zahlen von Defender833: Rund 580.000 Shorts-Aufrufe in 12 Monaten haben mir etwa 65 Euro gebracht. Creator bekommen 45 % ihres Anteils am Topf, mein voller Anteil lag also bei rund 25 Cent pro 1.000 Aufrufe. Nimm einen Creator, der noch nicht monetarisiert ist und [10 Millionen Shorts-Aufrufe für die Schwelle](/youtube-tipps-de/so-kommst-du-mit-youtube-shorts-ins-partner-programm/) macht. Bei meinem Wert wären das etwa 2.500 Euro, die YouTube behält oder für Musik ausgibt, gegenüber rund 15 Dollar Hosting. Das ist ein deutscher Gaming-Kanal, dein Wert kann anders aussehen. Was Creator über Werbung, Töpfe, Fans und Sponsoren bekommen, steht in [meinem großen Vergleich mit allen Quellen (auf Englisch)](/en/creator-money/).
 
 ## Am Hosting liegt es also nicht
 

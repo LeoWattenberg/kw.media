@@ -5,7 +5,7 @@ path: "/youtube-tipps-de/darum-verdienst-du-mehr-auf-youtube-als-auf-twitch-einn
 title: "DARUM verdienst du mehr auf YouTube als auf Twitch | Einnahmen Vergleich"
 excerpt: "Vergleicht digitale Einnahmen auf YouTube und Twitch und rechnet vor, wie viel Creator nach Gebühren tatsächlich erhalten."
 date: "2022-06-13T15:00:20"
-modified: "2022-06-13T15:00:20"
+modified: "2026-12-30T00:45:00"
 locale: "de"
 translationKey: "video:1dTIcDQb0pY"
 category: "video-tutorial"
@@ -31,6 +31,10 @@ postCta:
 ---
 
 <!-- kwm:article:start -->
+**Update, Dezember 2026:** Dieser Artikel beruht auf meinem Video vom Juni 2022, und drei Sachen darin waren falsch. Ich habe für die Mehrwertsteuer 19 % vom Preis abgezogen, statt durch 1,19 zu teilen. In den Twitch-Zeilen sind zwei verschiedene Sub-Preise durcheinandergeraten. Und einen Bit habe ich als einen Euro-Cent gezählt, Twitch zahlt aber einen US-Cent.
+
+Für 2027 habe ich alles neu gerechnet, jetzt auch mit TikTok, Kick und dem Geld, das du außerhalb der Plattformen verdienst. Die Antwort hat sich dabei auch geändert: Bei gleichen 70 % Anteil bringen dir Fans auf YouTube nicht mehr als auf Twitch. Die normalen 50/50 bei Twitch sind weiterhin schlechter. Das neue Video, alle Quellen und die ganze Rechnung findest du [auf dieser Seite (auf Englisch)](/en/creator-money/).
+
 ## Wie viel bleibt wirklich übrig? YouTube vs. Twitch im Einnahmenvergleich
 
 Wenn ein Zuschauer eine digitale Transaktion tätigt – sei es durch ein Abo oder eine Spende –, sieht das auf den ersten Blick nach einem einfachen Betrag aus. Doch zwischen dem Klick des Nutzers und dem Geld auf deinem Konto liegt ein komplexer Prozess aus Abzügen. Für dich als Creator ist es entscheidend zu verstehen, wie viel von diesem Bruttobetrag tatsächlich als Netto-Einkommen bei dir ankommt.

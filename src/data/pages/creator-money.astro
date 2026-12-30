@@ -1,0 +1,49 @@
+---
+import SitePageShell from '../../components/SitePageShell.astro';
+import { definePageModule } from '../../lib/site-page-module';
+import translations from './creator-money.json';
+
+export const pageModule = definePageModule('creator-money', translations);
+
+const { page, alternatePaths } = Astro.props;
+---
+
+<SitePageShell page={page} alternatePaths={alternatePaths} />
+
+<style is:global>
+	.content-html .source-chapters,
+	.content-html .source-list {
+		margin: 0 0 1.2em;
+		padding: 0;
+		list-style: none;
+	}
+
+	.content-html .source-chapters li {
+		padding: 4px 0;
+	}
+
+	.content-html .source-list li {
+		display: grid;
+		grid-template-columns: 3.2rem minmax(0, 1fr);
+		padding: 7px 8px;
+		border-bottom: 1px solid var(--color-line);
+		font-size: 1rem;
+		overflow-wrap: anywhere;
+		scroll-margin-top: 110px;
+	}
+
+	.content-html .source-list li:target {
+		background: var(--color-surface-alt);
+		outline: 2px solid var(--color-accent-dark);
+	}
+
+	.content-html .source-key {
+		color: var(--color-ink);
+		font-weight: 850;
+		font-variant-numeric: tabular-nums;
+	}
+
+	.content-html h3[id^='chapter-'] {
+		scroll-margin-top: 110px;
+	}
+</style>

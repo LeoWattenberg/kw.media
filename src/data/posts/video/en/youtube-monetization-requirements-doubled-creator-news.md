@@ -5,7 +5,7 @@ path: "/youtube-tips-en/youtube-monetization-requirements-doubled-creator-news/"
 title: "YouTube Monetization Requirements Doubled? | Creator News"
 excerpt: "Starting February 1st, 2027, YouTube is doubling the entry requirements for the YouTube Partner Program. To get revenue from ads, new creators will need 8,000 qualified long form watch hours in the last 365 days..."
 date: "2026-08-15T11:28:26"
-modified: "2026-08-15T11:28:26"
+modified: "2026-12-30T00:45:00"
 locale: "en"
 translationKey: "video:ENLBKsbO9ZI"
 category: "news-video"
@@ -44,6 +44,8 @@ While the entry thresholds are changing for new members, existing creators must 
 
 To ensure uninterrupted payments, these creators must manually accept the updated commerce product addendum module within YouTube Studio. The deadline for this action is January 31st, 2027. Failure to sign this update by the deadline will result in YouTube freezing your fan funding revenue until the document is accepted. While the revenue split for fan funding remains the same, the administrative requirement is mandatory to keep funds flowing.
 
+**Update, December 2026:** This isn't only about older contracts. Every partner has to accept the new YPP terms in YouTube Studio by January 31st, 2027. The commerce module comes on top if you switched on fan funding before 2023. If you miss the date, you stay in the program, but you stop earning from the affected features until you accept. YouTube explains it [on this help page](https://support.google.com/youtube/answer/12843009?hl=en).
+
 ### The End of Dormant Channels: New Activity Quotas
 
 Perhaps the most impactful change for established YPP members is the crackdown on "idling." YouTube is eliminating the possibility of maintaining monetization status on dormant channels. To remain an active member of the partner program, a channel must now consistently meet at least one of the following activity benchmarks:
@@ -67,6 +69,8 @@ These changes represent a strategic pivot by Alphabet. For several years, YouTub
 Now that the market has reached saturation and it has become clear that short-form ad margins are significantly lower than those of long-form content, Alphabet is shifting its focus from growth to profitability. By doubling thresholds and enforcing activity quotas, YouTube is "cutting the fat." This process involves purging dormant channels, automated "slop," and low-margin content inventory to clean up balance sheets and artificially boost profit margins on paper.
 
 ### What This Means for Your Business Model
+
+What each source of income is worth, and how much of it pauses if you miss the deadline, I've calculated for three model channels in [a video with all sources](/en/creator-money/).
 
 The implications of these updates are severe for creators whose business models rely on passive revenue from old videos or high-volume, low-effort Shorts filler. The runway for these strategies ends in early 2027. 
 
